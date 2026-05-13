@@ -1,0 +1,6 @@
+METADATA: Archivo de Sistema B
+FECHA: 2026-05-13
+TIPO: EXTRACTO
+id_transaccion;monto;tipo_norma
+TXN-003-2026;1500.00;A1
+005;3000.00;C3
